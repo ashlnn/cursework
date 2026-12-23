@@ -1,3 +1,8 @@
+ua\cursework\dao\DepartmentDao.class
+ua\cursework\dao\EmployeeDao.class
+ua\cursework\db\DatabaseConnection.class
 ua\cursework\App.class
+ua\cursework\ui\LoginView.class
+ua\cursework\ui\MainView.class
 ua\cursework\model\Department.class
 ua\cursework\model\Employee.class

@@ -1,3 +1,8 @@
 C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\App.java
-C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\src\main\java\ua\cursework\model\Department.java
-C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\src\main\java\ua\cursework\model\Employee.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\dao\DepartmentDao.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\dao\EmployeeDao.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\db\DatabaseConnection.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\model\Department.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\model\Employee.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\LoginView.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\MainView.java
