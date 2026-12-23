@@ -4,5 +4,13 @@ C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\dao\EmployeeDao
 C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\db\DatabaseConnection.java
 C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\model\Department.java
 C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\model\Employee.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\service\EmployeeFilter.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\DepartmentDialog.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\DepartmentTab.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\Dialogs.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\EmployeeDialog.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\EmployeeTab.java
 C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\LoginView.java
 C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\MainView.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\ui\Tables.java
+C:\Users\Oleksandra\Desktop\cursework\src\main\java\ua\cursework\util\Validator.java
